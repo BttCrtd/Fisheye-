@@ -11,6 +11,8 @@ export default function FormModal({ name, close }) {
       const data = Object.fromEntries(formData.entries());
 
       console.log(data);
+
+      close();
     };
   return (
     <section className="modal-container">
